@@ -1,0 +1,4 @@
+# This project uses only the Python standard library.
+# The line below installs the project itself in "editable" mode so that
+# `import search_benchmark` works from anywhere (tests, main program).
+-e .

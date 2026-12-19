@@ -1,0 +1,44 @@
+{
+  "datasets": [
+    {
+      "id": "random_unsorted_01",
+      "scenario": "unsorted",
+      "description": "Random-looking unsorted values, all different.",
+      "values": [42, 7, 93, 18, 65, 31, 80, 54, 12, 76],
+      "successful_targets": [65, 42, 76],
+      "unsuccessful_targets": [50, 100]
+    },
+    {
+      "id": "random_unsorted_02",
+      "scenario": "unsorted",
+      "description": "Second random-looking unsorted dataset, all different.",
+      "values": [27, 3, 58, 91, 14, 66, 39, 85, 22, 70],
+      "successful_targets": [27, 70, 91],
+      "unsuccessful_targets": [0, 60]
+    },
+    {
+      "id": "already_sorted_01",
+      "scenario": "sorted",
+      "description": "Values already sorted in ascending order. Targets include the first and last element.",
+      "values": [5, 12, 19, 26, 33, 40, 47, 54, 61, 68],
+      "successful_targets": [5, 33, 68],
+      "unsuccessful_targets": [1, 100]
+    },
+    {
+      "id": "reverse_sorted_01",
+      "scenario": "reverse_sorted",
+      "description": "Values sorted in descending order. Targets include the first and last element.",
+      "values": [90, 81, 72, 63, 54, 45, 36, 27, 18, 9],
+      "successful_targets": [90, 45, 9],
+      "unsuccessful_targets": [50, 100]
+    },
+    {
+      "id": "repeated_values_01",
+      "scenario": "repeated_values",
+      "description": "Unsorted values with repeated numbers (4 appears three times, 8 and 15 twice).",
+      "values": [4, 8, 4, 15, 8, 16, 23, 4, 42, 15],
+      "successful_targets": [4, 15, 42],
+      "unsuccessful_targets": [5, 50]
+    }
+  ]
+}
