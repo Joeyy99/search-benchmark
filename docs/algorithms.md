@@ -34,9 +34,16 @@ unsorted data. Returns the first occurrence.
 
 ## Sorting
 
-Returns a new ascending list and never modifies the original, because
-sequential search uses the original order. The sorting algorithm is chosen by
-its owner and documented in this file.
+`sort_dataset` returns a new ascending list and never modifies the original,
+because sequential search uses the original order of the same dataset.
+
+The chosen algorithm is **insertion sort**. It builds the sorted list one
+element at a time: each element is compared with the elements to its left,
+the greater ones are shifted one position to the right, and the element is
+inserted in the gap. It uses `>` (not `>=`), so repeated values keep their
+relative order. For 10 elements the cost is negligible: at most 45
+comparisons (reverse-sorted input) and at least 9 (already sorted input).
+Sorting comparisons are not part of the search comparison count.
 
 ## Binary search
 
