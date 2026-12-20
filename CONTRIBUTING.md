@@ -25,7 +25,7 @@ Each student works on one personal branch. Never commit directly to `main`.
 
 | Student | Branch |
 |---------|--------|
-| Joel    | `feature/joel-boilerplate` |
+| Joel    | `feature/joel-sorting` |
 | David   | `feature/david-sequential` |
 | Derlis  | `feature/derlis-binary` |
 | Juan    | `feature/juan-benchmark` |

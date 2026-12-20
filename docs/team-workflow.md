@@ -6,17 +6,17 @@ Each file has one owner so students do not edit the same lines.
 
 | Owner | Files |
 |-------|-------|
-| Joel | `README.md`, `CONTRIBUTING.md`, `CODEOWNERS`, `pyproject.toml`, `requirements.txt`, `.gitignore`, `data/`, `docs/project-overview.md`, `docs/team-workflow.md`, `src/search_benchmark/main.py`, `src/search_benchmark/datasets/`, `src/search_benchmark/algorithms/search_result.py`, `tests/test_datasets.py`, `tests/test_search_result.py` |
-| David | `src/search_benchmark/algorithms/sequential_search.py`, `tests/test_sequential_search.py` |
-| Derlis | `src/search_benchmark/algorithms/sorting.py`, `src/search_benchmark/algorithms/binary_search.py`, `tests/test_sorting.py`, `tests/test_binary_search.py` |
-| Juan | `src/search_benchmark/benchmark/`, `src/search_benchmark/reporting/`, `docs/benchmark-methodology.md`, `docs/evidence/`, new `tests/test_runner.py` and `tests/test_results_table.py` |
+| Joel | `README.md`, `CONTRIBUTING.md`, `CODEOWNERS`, `pyproject.toml`, `requirements.txt`, `.gitignore`, `.github/`, `data/`, `docs/project-overview.md`, `docs/team-workflow.md`, `src/search_benchmark/main.py`, `src/search_benchmark/datasets/`, `src/search_benchmark/algorithms/search_result.py`, `src/search_benchmark/algorithms/sorting.py`, `tests/test_datasets.py`, `tests/test_search_result.py`, `tests/test_sorting.py` |
+| David | `src/search_benchmark/algorithms/sequential_search.py`, `src/search_benchmark/reporting/results_table.py`, `tests/test_sequential_search.py`, `tests/test_results_table.py` |
+| Derlis | `src/search_benchmark/algorithms/binary_search.py`, `tests/test_binary_search.py`, `tests/test_search_agreement.py` |
+| Juan | `src/search_benchmark/benchmark/`, `docs/benchmark-methodology.md`, `docs/evidence/`, `docs/conclusions.md`, `tests/test_runner.py` |
 | Shared | `docs/algorithms.md`: each student edits only the section about their own algorithm |
 
 ## Branches
 
 | Student | Branch |
 |---------|--------|
-| Joel | `feature/joel-boilerplate` |
+| Joel | `feature/joel-sorting` |
 | David | `feature/david-sequential` |
 | Derlis | `feature/derlis-binary` |
 | Juan | `feature/juan-benchmark` |

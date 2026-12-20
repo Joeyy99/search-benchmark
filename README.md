@@ -67,10 +67,10 @@ tests/                               unittest test suite
 
 | Student | Responsibility |
 |---------|----------------|
-| Joel    | Architecture, boilerplate, integration, final validation |
-| David   | Sequential search |
-| Derlis  | Sorting and binary search |
-| Juan    | Benchmark, metrics, results table and conclusions |
+| Joel    | Architecture, boilerplate, sorting, integration, final validation |
+| David   | Sequential search and results table |
+| Derlis  | Binary search and search agreement tests |
+| Juan    | Benchmark runner, time measurements and conclusions |
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the Git workflow and
 [docs/](docs/) for the technical documentation.
