@@ -23,11 +23,11 @@ python -m pip install -r requirements.txt
 
 Each student works on one personal branch. Never commit directly to `main`.
 
-| Student | Branch |
-|---------|--------|
-| Joel    | `feature/joel-sorting` |
-| David   | `feature/david-sequential` |
-| Derlis  | `feature/derlis-binary` |
+| Student | Branches |
+|---------|----------|
+| Joel    | `feature/joel-sorting`, later `feature/joel-integration` |
+| David   | `feature/david-sequential`, `feature/david-results-table` |
+| Derlis  | `feature/derlis-binary`, `feature/derlis-integration-tests` |
 | Juan    | `feature/juan-benchmark` |
 
 If the branch already exists on GitHub:

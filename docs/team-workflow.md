@@ -14,12 +14,12 @@ Each file has one owner so students do not edit the same lines.
 
 ## Branches
 
-| Student | Branch |
-|---------|--------|
-| Joel | `feature/joel-sorting` |
-| David | `feature/david-sequential` |
-| Derlis | `feature/derlis-binary` |
-| Juan | `feature/juan-benchmark` |
+| Student | Branches |
+|---------|----------|
+| Joel    | `feature/joel-sorting`, later `feature/joel-integration` |
+| David   | `feature/david-sequential`, `feature/david-results-table` |
+| Derlis  | `feature/derlis-binary`, `feature/derlis-integration-tests` |
+| Juan    | `feature/juan-benchmark` |
 
 ## Review rules
 
