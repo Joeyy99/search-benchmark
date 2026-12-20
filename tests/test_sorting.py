@@ -17,7 +17,6 @@ class InterfaceTest(unittest.TestCase):
         self.assertEqual(parameters, ["values"])
 
 
-@unittest.skip("Pending: Derlis must implement sort_dataset.")
 class BehaviorTest(unittest.TestCase):
     def setUp(self) -> None:
         self.datasets = load_datasets()
