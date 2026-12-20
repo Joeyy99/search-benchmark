@@ -1,8 +1,4 @@
-"""Tests for sorting (owner: Derlis).
-
-``InterfaceTest`` runs now. ``BehaviorTest`` is skipped until Derlis implements
-``sort_dataset``; he must remove the ``@unittest.skip`` line afterwards.
-"""
+"""Tests for sorting (owner: Joel)."""
 
 import inspect
 import unittest
@@ -35,6 +31,31 @@ class BehaviorTest(unittest.TestCase):
         result = sort_dataset(data)
         self.assertEqual(data, [3, 1, 2])
         self.assertIsNot(result, data)
+
+
+class EdgeCaseTest(unittest.TestCase):
+    def test_empty_input_returns_empty_list(self) -> None:
+        self.assertEqual(sort_dataset([]), [])
+
+    def test_single_element(self) -> None:
+        self.assertEqual(sort_dataset([7]), [7])
+
+    def test_already_sorted_input(self) -> None:
+        self.assertEqual(sort_dataset([1, 2, 3, 4, 5]), [1, 2, 3, 4, 5])
+
+    def test_reverse_sorted_input(self) -> None:
+        self.assertEqual(sort_dataset([5, 4, 3, 2, 1]), [1, 2, 3, 4, 5])
+
+    def test_negative_values_and_zero(self) -> None:
+        self.assertEqual(sort_dataset([3, -1, 0, -7, 2]), [-7, -1, 0, 2, 3])
+
+    def test_all_values_equal(self) -> None:
+        self.assertEqual(sort_dataset([5, 5, 5, 5]), [5, 5, 5, 5])
+
+    def test_tuple_input_returns_a_list(self) -> None:
+        result = sort_dataset((9, 3, 6))
+        self.assertIsInstance(result, list)
+        self.assertEqual(result, [3, 6, 9])
 
 
 if __name__ == "__main__":
