@@ -28,7 +28,7 @@ Each file has one owner so students do not edit the same lines.
 - Joel reviews and approves the Pull Requests of David, Derlis and Juan.
 - GitHub does not allow approving your own Pull Request. Joel's own Pull
   Requests are merged using the administrator bypass (see below).
-
+- Pull Requests use **Squash and merge** only (configured in the `main` ruleset).
 ## GitHub configuration (done by Joel)
 
 `CODEOWNERS` only requests a review. The rules are enforced by a branch

@@ -124,3 +124,9 @@ To continue working, bring `main` into your branch:
 git switch feature/<your-branch>
 git merge main
 ```
+- Pull Requests are merged with **Squash and merge**: all commits of a PR
+  become one commit in `main`, and the PR title becomes the commit message.
+- Do not delete your branch after the merge. Branches are part of the project
+  evidence.
+- If you keep working on the same branch after a merge, first run
+  `git fetch origin` and `git merge origin/main`.
